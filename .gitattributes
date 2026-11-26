@@ -1,1 +1,6 @@
 *.sh text eol=lf
+# Keep GitHub's language bar honest: pitch, design and video material is not the product.
+video/** linguist-documentation
+design/** linguist-documentation
+web/pitch/** linguist-documentation
+web/pitch.html linguist-documentation

@@ -11,6 +11,8 @@ Paste a GitHub repository. RISE finds every object-storage call in the code, has
 </p>
 
 <p align="center">
+  <a href="https://github.com/franciscogfsm/Rise/stargazers"><img src="https://img.shields.io/github/stars/franciscogfsm/Rise?style=flat&color=E3B341" alt="Stars"></a>
+  <a href="https://github.com/franciscogfsm/Rise/commits"><img src="https://img.shields.io/github/last-commit/franciscogfsm/Rise?style=flat&label=updated&color=2EA043" alt="Last commit"></a>
   <img src="https://img.shields.io/badge/license-Apache--2.0-0A8A74" alt="license Apache-2.0">
   <img src="https://img.shields.io/badge/python-3.12-2563EB" alt="python 3.12">
   <img src="https://img.shields.io/badge/tests-119%20passing-0A8A74" alt="119 tests passing">
